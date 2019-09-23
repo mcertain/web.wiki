@@ -1,10 +1,10 @@
 This page contains some preview images of the WhyChat application captured during testing the first prototype.
 <br>
 <br>**Login Page:**
-<p align="top">[[https://mcertain.github.io/web/images/WhyChat/P1.PNG|width=225px]]</p>
+<p valign="top">[[https://mcertain.github.io/web/images/WhyChat/P1.PNG|width=225px]]</p>
 <br>
 <br>**Received Messages:**
-<p align="top">[[https://mcertain.github.io/web/images/WhyChat/P2.PNG|width=225px]]
+<p valign="top">[[https://mcertain.github.io/web/images/WhyChat/P2.PNG|width=225px]]
 [[https://mcertain.github.io/web/images/WhyChat/P3.PNG|width=225px]]</p>
 <br>
 <br>**Viewing Received Text Messages:**
