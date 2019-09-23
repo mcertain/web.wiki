@@ -4,12 +4,12 @@ This page contains some preview images of the WhyChat application captured durin
 <br>[[https://mcertain.github.io/web/images/WhyChat/P1.PNG|width=225px]]
 <br>
 <br>**Received Messages:**
-[[https://mcertain.github.io/web/images/WhyChat/P2.PNG|width=225px]]
-[[https://mcertain.github.io/web/images/WhyChat/P3.PNG|width=225px]]
+<br>[[https://mcertain.github.io/web/images/WhyChat/P2.PNG|width=225px]]
+[[https://mcertain.github.io/web/images/WhyChat/P3.PNG|width=274px]]
 <br>
 <br>**Viewing Received Text Messages:**
 <br>[[https://mcertain.github.io/web/images/WhyChat/P4.PNG|width=225px]]
-[[https://mcertain.github.io/web/images/WhyChat/P5.PNG|width=225px]]
+[[https://mcertain.github.io/web/images/WhyChat/P5.PNG|width=274px]]
 <br>
 <br>**Deleting Messages:**
 <br>[[https://mcertain.github.io/web/images/WhyChat/P6.PNG|width=225px]]
