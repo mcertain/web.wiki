@@ -1,4 +1,4 @@
-This page contains some preview images of the WhyChat application captured during testing the first prototype.
+<p align="top">This page contains some preview images of the WhyChat application captured during testing the first prototype.
 <br>
 <br>**Login Page:**
 <br>[[https://mcertain.github.io/web/images/WhyChat/P1.PNG|width=225px]]
@@ -16,3 +16,4 @@ This page contains some preview images of the WhyChat application captured durin
 <br>
 <br>**Voice Messages:**
 <br>[[https://mcertain.github.io/web/images/WhyChat/P7.PNG|width=225px]]
+</p>
